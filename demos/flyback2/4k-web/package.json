@@ -1,0 +1,7 @@
+{
+  "name": "flyback2-4k",
+  "private": true,
+  "devDependencies": {
+    "terser": "5.46.0"
+  }
+}

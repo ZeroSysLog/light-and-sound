@@ -1,0 +1,91 @@
+Studies in Light and Sound (light-and-sound)
+Copyright © 2026 syszero
+
+See LICENSE.ja.md for the Japanese translation.
+
+The terms depend on what you use. A document, its illustrations and the
+code it describes can each have a different license.
+
+1. Software and original releases
+
+These project-specific terms cover the apps and launchers in releases/,
+the project code in demos/ (including shaders, scores, synthesizers,
+build files and tools), and the player code in media/index.html. They
+also cover copies of that code reproduced in the documentation.
+
+syszero grants you the following permissions free of charge for
+noncommercial purposes.
+
+  * Download, copy and run the software for personal viewing.
+  * Read, build, run and modify the code privately for study, research
+    and experiments. Keep the copyright and license notices with copies.
+  * Screen an original, unmodified work at a noncommercial event. Credit
+    syszero in the programme or on screen alongside the work title and
+    the collection title, Studies in Light and Sound.
+  * Redistribute an original individual ZIP from releases/ free of charge
+    and byte for byte unchanged. Provide the work title, this copyright
+    notice and a copy of or link to this LICENSE alongside the ZIP.
+    Leave the ZIP intact. The hashes are in releases/SHA256SUMS.
+
+For this section, noncommercial use means use that is not primarily
+intended to obtain a commercial advantage or monetary compensation.
+Obtain separate permission from the relevant rights holders for commercial
+use (including advertising), for redistribution of project source code,
+or for distribution or public screening of modified builds. The ZIP
+permission applies only to individual release archives. The collection
+archive also contains source code.
+
+You may apply the techniques in your own independent implementations.
+No project tool in this edition has a separate MIT license.
+
+The software is provided as is, without warranties. To the extent
+permitted by law, syszero accepts no liability for damage resulting
+from its use. Rights in the software not granted here are reserved.
+
+2. Documentation
+
+The original explanatory text in the README files and docs/, including
+technical notes and measurement reports, is licensed under Creative
+Commons Attribution 4.0 International (CC BY 4.0).
+https://creativecommons.org/licenses/by/4.0/legalcode.en
+
+You may share and adapt this text, including for commercial purposes,
+subject to the license. Section 1 covers reproduced project code and
+section 3 covers images and other media embedded in the documents.
+
+3. Video, music and still images
+
+The original audiovisual works, compositions, recordings and still
+images are licensed under Creative Commons Attribution-NonCommercial-
+NoDerivatives 4.0 International (CC BY-NC-ND 4.0).
+https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode.en
+
+This includes the images in gallery/ and docs/figures/, the videos and
+audio in media/previews/ and media/audio/ when included, and the original
+images and music rendered by the demos. Section 1 covers the software
+that generates them.
+
+You may share the original material noncommercially with attribution.
+The license permits private noncommercial adaptations. Obtain separate
+permission to share an adaptation, such as a remix or a new video
+synchronized to the music, or to use this material commercially.
+
+4. Credit and scope
+
+For sections 2 and 3, the linked Creative Commons legal terms govern.
+Credit syszero, name the collection Studies in Light and Sound
+(light-and-sound) and identify the item. Retain supplied attribution,
+copyright, license and disclaimer notices as required by the applicable
+license. Include the license URL.
+Link to the source where reasonably practicable. Indicate changes and
+preserve any earlier change notices. The software conditions in section 1
+do not impose additional restrictions on Creative Commons material.
+
+Example credit for an unmodified image
+MINAMO — Studies in Light and Sound (light-and-sound)
+© 2026 syszero
+CC BY-NC-ND 4.0 · https://creativecommons.org/licenses/by-nc-nd/4.0/
+
+Third-party materials and dependencies retain their own licenses.
+Nothing here limits exceptions or other rights you have under applicable
+law. These terms apply only to rights syszero is entitled to grant.
