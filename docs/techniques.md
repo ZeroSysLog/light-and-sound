@@ -2,7 +2,7 @@
 
 [作品一覧](../README.ja.md)　·　[上映とオフスクリーン測定](measurements.md)　·　[配布版の照合](../releases/README.md)
 
-場面ごとの仕組みと比較画像を、[7つの技術解説](implementation.ja.md) と [Seven techniques](implementation.en.md) にまとめました。
+場面ごとの仕組みと比較画像を、[8つの技術解説](implementation.ja.md) と [Eight techniques](implementation.en.md) にまとめました。
 
 ## 音を画面に刻む
 
@@ -16,9 +16,15 @@
 
 [FLYBACK](../demos/flyback/README.md) から [FLYBACK II](../demos/flyback2/original/README.md) へ、橋、塔、急降下の位置を音楽の区切りに合わせてきました。[REAL 2.1](../demos/flyback2/real-2.1/README.md) では光輪を外し、固定した街と光源を往路と復路で見せています。
 
-[REAL 2.2](../demos/flyback2/real-2.2/README.md) と [REAL 2.3](../demos/flyback2/real-2.3/README.md) の試写には同じ映像を使っています。41.6秒の山並みと54.4秒の急降下に注目すると、「FIRST LIGHT」の弦とピアノ、「PRESSURE LINE」のシンセと低音が、同じ飛行に異なる速さの感覚を与えます。
+[REAL 2.2](../demos/flyback2/real-2.2/README.md) と [REAL 2.3.0](../demos/flyback2/real-2.3/README.md) の試写には同じ映像を使っています。41.6秒の山並みと54.4秒の急降下に注目すると、「FIRST LIGHT」の弦とピアノ、「PRESSURE LINE」のシンセと低音が、同じ飛行に異なる速さの感覚を与えます。
 
-[DUSK](../demos/flyback2/dusk/README.md) と [NIGHT](../demos/flyback2/night/README.md) では、航路と「AXLE」をそろえました。夕景の逆光で輪郭が強く出る場所を、夜は街灯、機首灯、車列の光で描き分けています。
+[DUSK](../demos/flyback2/dusk/README.md) と [NIGHT 3.1.0](../demos/flyback2/night/README.md) では、航路と「AXLE」をそろえました。夕景の逆光で輪郭が強く出る場所を、夜は街灯、機首灯、車列の光で描き分けています。
+
+## 1080pで120 Hzを目指す
+
+[REAL 2.3.1](../demos/flyback2/real-2.3.1/README.md) は建物の配置を先に決め、描画に余裕のある場面で後のコマも描いておきます。曲は「DIE PRESS」に替わり、朝の光や窓の描写にも変更があります。[NIGHT 3.3.0](../demos/flyback2/night-3.3.0/README.md) は「AXLE」を引き継ぎ、街の固定部分を起動時に計算します。
+
+120 Hzでは1コマの持ち時間は約8.33 msです。描画時間が短くても、画面への提示が間に合うとは限りません。[事前計算の仕組み](implementation.ja.md#optimized) と [M5での上映記録](measurements.md#optimized) をあわせてご覧ください。
 
 ## 4 KiBの中で何を動かすか
 

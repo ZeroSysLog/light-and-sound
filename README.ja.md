@@ -1,6 +1,6 @@
 # 光と音の習作集
 
-`light-and-sound`　·　[English](README.md)　·　[全ZIPと旧版](releases/README.md)　·　[7つの技術解説](docs/implementation.ja.md)　·　[制作ノート](docs/techniques.md)　·　[M5の測定記録](docs/measurements.md)　·　[ライセンス](LICENSE.ja.md)
+`light-and-sound`　·　[English](README.md)　·　[全ZIPと旧版](releases/README.md)　·　[8つの技術解説](docs/implementation.ja.md)　·　[制作ノート](docs/techniques.md)　·　[M5の測定記録](docs/measurements.md)　·　[ライセンス](LICENSE.ja.md)
 
 メガデモに憧れて作った、映像も音楽もコードで生み出す習作集です。
 
@@ -12,7 +12,7 @@
 
 | 版 | 必要な環境 | 再生方法 |
 |---|---|---|
-| RUNOUT、MINAMO、FLYBACK、FLYBACK IIの通常版とNATIVE INTRO | **Apple Silicon搭載Mac、macOS 15以降**、Metal、ディスプレイ、音声出力 | Finderで `.app` を開くと全画面で始まります。開発ツールは不要です。 |
+| RUNOUT、MINAMO、FLYBACK、FLYBACK IIの通常版・最適化版、NATIVE INTRO | **Apple Silicon搭載Mac、macOS 15以降**、Metal、ディスプレイ、音声出力 | Finderで `.app` を開くと全画面で始まります。開発ツールは不要です。 |
 | 4K ROAD・4K LAUNCH | Apple Silicon搭載Mac、Metal、ディスプレイ、音声出力、**Xcode Command Line Tools相当のコンパイラとmacOS SDK** | `.app` を開くたびに、内蔵ソースをコンパイルしてから再生します。 |
 | 4K WEB | macOS、WebGL 2とWeb Audioに対応したブラウザ、音声出力 | `FLYBACK2.command` を開き、ブラウザで **PLAY** を選びます。**F** で全画面に切り替えられます。 |
 
@@ -20,7 +20,7 @@
 
 **RUNOUTの追加表現**　盤面の回折光を描くには、Apple GPU Family 10に対応するMac（M5など）とmacOS 26以降が必要です。この機能が使えない場合は通常の描画で再生します。実機測定にはApple M5を使いました。M1〜M4での再生性能は未測定です。
 
-動画付きのセットでは、`media/index.html` をブラウザで開くと全編を試写できます。ソースからビルドする場合は、下の作品名から各作品の手順を参照してください。
+動画付きのセットでは、`media/index.html` をブラウザで開くと試写できます。REAL 2.3.1は16秒の抜粋、NIGHT 3.3.0には3.1.0の参考映像を収録しています。ソースからビルドする場合は、下の作品名から各作品の手順を参照してください。
 
 ## 免責事項
 
@@ -28,9 +28,21 @@
 
 法令上認められる範囲で、作者の syszero は、本ソフトウェアの使用により生じた損害について責任を負いません。詳しくは[利用条件](LICENSE.ja.md)の第1節をご覧ください。
 
+## 1080p・120 Hz向け最適化版
+
+[最適化の技術解説](docs/implementation.ja.md#optimized)
+
+両版とも1920×1080のSDRで描画します。画面の最大リフレッシュレートが120 Hz以上なら120 fps、それ以外は60 fpsが目標です。Apple M5で全編を遅延なく表示できたのは、REALが3回中1回、NIGHTが1回中1回でした。[実測値と測定条件](docs/measurements.md#optimized)
+
+| 場面 | 作品・ソース | ダウンロード |
+|---|---|---|
+| [<img src="gallery/flyback2-real-2.3.1.png" width="220" alt="FLYBACK II REAL 2.3.1">](gallery/flyback2-real-2.3.1.png) | **[FLYBACK II REAL 2.3.1](demos/flyback2/real-2.3.1/README.md)** · 80 s<br>2.3.0と同じ航路で、街と朝日の描画を軽くしました。新曲は150 BPMの「DIE PRESS」です。 | [1080p · 93,478 B](releases/flyback2/real-2.3.1/FLYBACK2-REAL-2.3.1-1080p.zip) |
+| [<img src="gallery/flyback2-night-3.3.0.png" width="220" alt="FLYBACK II NIGHT 3.3.0">](gallery/flyback2-night-3.3.0.png) | **[FLYBACK II NIGHT 3.3.0](demos/flyback2/night-3.3.0/README.md)** · 80 s<br>航路と曲「AXLE」を保ち、建物や橋の配置を起動時に計算します。参考画像は3.1.0のものです。 | [1080p · 120,000 B](releases/flyback2/night-3.3.0/FLYBACK2-NIGHT-3.3.0-1080p.zip) |
+
+
 ## 光の三景
 
-720pは描画負荷を抑え、1080pは窓枠や山の稜線まで細かく描きます。REAL 2.2と2.3は同じ映像で曲を聴き比べられます。
+720pは描画負荷を抑え、1080pは窓枠や山の稜線まで細かく描きます。REAL 2.2.0と2.3.0は同じ映像で曲を聴き比べられます。
 
 | 場面 | 作品・ソース | ダウンロード |
 |---|---|---|

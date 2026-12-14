@@ -1,5 +1,29 @@
 [
   {
+    "key": "flyback2/real-2.3.1",
+    "title": "FLYBACK II REAL 2.3.1",
+    "profile": "1080p",
+    "zip": "flyback2/real-2.3.1/FLYBACK2-REAL-2.3.1-1080p.zip",
+    "bytes": 93478,
+    "sha256": "cb561395e82e63a0fe65336d245de91c963a4488dafce3b9569f26fcc500d443",
+    "opens_as": "FLYBACK2-REAL.app",
+    "source_zip": "flyback2/real-2.3/optimized/dist/FLYBACK2-REAL.zip",
+    "record": "flyback2/real-2.3/optimized/reports/release.json",
+    "record_sha256": "9bf66bbefed84b3683a906cf7ee6d86a918465d1b38794610e54d623be2d9eec"
+  },
+  {
+    "key": "flyback2/night-3.3.0",
+    "title": "FLYBACK II NIGHT 3.3.0",
+    "profile": "1080p",
+    "zip": "flyback2/night-3.3.0/FLYBACK2-NIGHT-3.3.0-1080p.zip",
+    "bytes": 120000,
+    "sha256": "5db8dd2100848f436c7e45e96f11317733f48d5abcb8fa6f92458eacc5d4c4c6",
+    "opens_as": "FLYBACK2-NIGHT-120.app",
+    "source_zip": "flyback2/night/fullhd120/dist/FLYBACK2-NIGHT-120.zip",
+    "record": "flyback2/night/fullhd120/reports/release.json",
+    "record_sha256": "f7578aaf49dbc1c59f84daf7c34b6e59c32ba7a1cb68beb95effd999650a1853"
+  },
+  {
     "key": "flyback2/night",
     "title": "FLYBACK II NIGHT 3.1.0",
     "profile": "720p",

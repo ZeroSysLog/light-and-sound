@@ -16,6 +16,8 @@ ROADとLAUNCHは起動時にCommand Line ToolsとmacOS SDKが必要です。WEB�
 
 | ZIP | 方式・解像度 | バイト | 展開後 |
 |---|---|---:|---|
+| [FLYBACK II REAL 2.3.1](flyback2/real-2.3.1/FLYBACK2-REAL-2.3.1-1080p.zip) | 1080p | 93,478 | `FLYBACK2-REAL.app` |
+| [FLYBACK II NIGHT 3.3.0](flyback2/night-3.3.0/FLYBACK2-NIGHT-3.3.0-1080p.zip) | 1080p | 120,000 | `FLYBACK2-NIGHT-120.app` |
 | [FLYBACK II NIGHT 3.1.0](flyback2/night/FLYBACK2-NIGHT-3.1.0-720p.zip) | 720p | 236,924 | `FLYBACK2-NIGHT-720p.app` |
 | [FLYBACK II NIGHT 3.1.0](flyback2/night/FLYBACK2-NIGHT-3.1.0-1080p.zip) | 1080p | 236,842 | `FLYBACK2-NIGHT.app` |
 | [FLYBACK II DUSK 3.0.0](flyback2/dusk/FLYBACK2-DUSK-3.0.0-720p.zip) | 720p | 191,687 | `FLYBACK2-DUSK-720p.app` |

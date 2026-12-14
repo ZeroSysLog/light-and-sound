@@ -1,6 +1,6 @@
 # Studies in Light and Sound
 
-`light-and-sound` · [日本語](README.ja.md) · [All downloads](releases/README.md) · [Seven techniques](docs/implementation.en.md) · [Production notes (JA)](docs/techniques.md) · [M5 measurements (JA)](docs/measurements.md) · [License](LICENSE)
+`light-and-sound` · [日本語](README.ja.md) · [All downloads](releases/README.md) · [Eight techniques](docs/implementation.en.md) · [Production notes (JA)](docs/techniques.md) · [M5 measurements (JA)](docs/measurements.md) · [License](LICENSE)
 
 My love of megademos inspired these short studies. In each one, code generates both the visuals and the music.
 
@@ -12,7 +12,7 @@ My love of megademos inspired these short studies. In each one, code generates b
 
 | Edition | Requirements | How to play |
 |---|---|---|
-| RUNOUT, MINAMO, FLYBACK, standard FLYBACK II editions and NATIVE INTRO | **Mac with Apple silicon, macOS 15 or later**, Metal, a display and audio output | Open the `.app` in Finder for full-screen playback. No developer tools are required. |
+| RUNOUT, MINAMO, FLYBACK, standard and optimized FLYBACK II editions, and NATIVE INTRO | **Mac with Apple silicon, macOS 15 or later**, Metal, a display and audio output | Open the `.app` in Finder for full-screen playback. No developer tools are required. |
 | 4K ROAD and 4K LAUNCH | Mac with Apple silicon, Metal, a display, audio output, **a compiler and the macOS SDK** (Xcode Command Line Tools or equivalent) | Open the `.app`. It compiles the bundled source each time it starts. |
 | 4K WEB | macOS, a browser with WebGL 2 and Web Audio, and audio output | Open `FLYBACK2.command` and select **PLAY** in the browser. Press **F** for full screen. |
 
@@ -20,7 +20,7 @@ Press **Esc** to stop playback. The apps are not notarized and the 4K WEB script
 
 **RUNOUT's diffraction effect** requires macOS 26 or later and a Mac that supports Apple GPU Family 10, such as an M5 Mac. Standard rendering works without this effect. Performance measurements were taken on an Apple M5. Playback performance on M1 through M4 Macs remains untested.
 
-If you have the edition with videos, open `media/index.html` in a browser to watch the full films. To build from source, follow the links in the film titles below.
+If you have the edition with videos, open `media/index.html` in a browser to watch the previews. REAL 2.3.1 has a 16-second excerpt. The NIGHT 3.3.0 entry uses a reference film from 3.1.0. To build from source, follow the links in the film titles below.
 
 ## Disclaimer
 
@@ -28,9 +28,21 @@ The apps and source code are provided as is, without warranties. Meeting the req
 
 To the extent permitted by law, syszero accepts no liability for damage resulting from use of the software. See section 1 of the [project license](LICENSE) for details.
 
+## Optimized for 1080p at 120 Hz
+
+[How the optimizations work](docs/implementation.en.md#optimized)
+
+Both editions render at 1920×1080 in SDR. They target 120 fps on displays reporting a maximum refresh rate of at least 120 Hz and 60 fps otherwise. On an Apple M5, one of three REAL runs and the single NIGHT run finished without a late frame. [M5 measurements (Japanese)](docs/measurements.md#optimized)
+
+| Still | Film and source | Download |
+|---|---|---|
+| [<img src="gallery/flyback2-real-2.3.1.png" width="220" alt="FLYBACK II REAL 2.3.1">](gallery/flyback2-real-2.3.1.png) | **[FLYBACK II REAL 2.3.1](demos/flyback2/real-2.3.1/README.md)** · 80 s<br>The flight follows the 2.3.0 route with revised city and sunlight rendering and a new 150 BPM score, DIE PRESS. | [1080p · 93,478 B](releases/flyback2/real-2.3.1/FLYBACK2-REAL-2.3.1-1080p.zip) |
+| [<img src="gallery/flyback2-night-3.3.0.png" width="220" alt="FLYBACK II NIGHT 3.3.0">](gallery/flyback2-night-3.3.0.png) | **[FLYBACK II NIGHT 3.3.0](demos/flyback2/night-3.3.0/README.md)** · 80 s<br>The route and score, AXLE, are unchanged. The app computes building and bridge layouts at startup. The reference image is from 3.1.0. | [1080p · 120,000 B](releases/flyback2/night-3.3.0/FLYBACK2-NIGHT-3.3.0-1080p.zip) |
+
+
 ## Flights through light
 
-Choose 720p for lighter rendering or 1080p for detail. REAL 2.2 and 2.3 pair the same pictures with different scores.
+Choose 720p for lighter rendering or 1080p for detail. REAL 2.2.0 and 2.3.0 pair the same pictures with different scores.
 
 | Still | Film and source | Download |
 |---|---|---|
